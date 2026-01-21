@@ -1,0 +1,109 @@
+{
+  "common": {
+    "appName": "ExpenseTracker",
+    "loading": "Cargando...",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "add": "Agregar",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "export": "Exportar",
+    "all": "Todos",
+    "noData": "No hay datos disponibles",
+    "confirm": "Confirmar",
+    "success": "Éxito",
+    "error": "Error"
+  },
+  "navigation": {
+    "dashboard": "Panel",
+    "expenses": "Gastos"
+  },
+  "categories": {
+    "Food": "Comida",
+    "Transportation": "Transporte",
+    "Entertainment": "Entretenimiento",
+    "Shopping": "Compras",
+    "Bills": "Facturas",
+    "Other": "Otros",
+    "all": "Todas las categorías"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "subtitle": "Rastrea y administra tus gastos",
+    "totalSpending": "Gasto Total",
+    "thisMonth": "Este Mes",
+    "currentMonthSpending": "Gasto del mes actual",
+    "averageExpense": "Gasto Promedio",
+    "perTransaction": "Por transacción",
+    "topCategory": "Categoría Principal",
+    "noExpensesYet": "Sin gastos aún",
+    "recentExpenses": "Gastos Recientes",
+    "viewAll": "Ver todos",
+    "expenses": "gastos",
+    "monthlyTrend": "Tendencia de Gastos Mensuales",
+    "categoryBreakdown": "Gastos por Categoría",
+    "noSpendingData": "No hay datos de gastos disponibles"
+  },
+  "expenses": {
+    "title": "Gastos",
+    "subtitle": "Ver y administrar todos tus gastos",
+    "addExpense": "Agregar Gasto",
+    "editExpense": "Editar Gasto",
+    "addNew": "Agregar Nuevo Gasto",
+    "noExpenses": "No se encontraron gastos",
+    "noExpensesHint": "Comienza a rastrear tus gastos agregando tu primer gasto.",
+    "adjustFilters": "Intenta ajustar los filtros para encontrar lo que buscas.",
+    "showing": "Mostrando",
+    "expense": "gasto",
+    "expensePlural": "gastos",
+    "expenseAdded": "¡Gasto agregado!",
+    "expenseUpdated": "¡Gasto actualizado!",
+    "expenseDeleted": "¡Gasto eliminado!"
+  },
+  "form": {
+    "amount": "Monto",
+    "amountPlaceholder": "0.00",
+    "category": "Categoría",
+    "description": "Descripción",
+    "descriptionPlaceholder": "¿En qué gastaste?",
+    "date": "Fecha",
+    "addExpense": "Agregar Gasto",
+    "updateExpense": "Actualizar Gasto",
+    "adding": "Agregando...",
+    "updating": "Actualizando...",
+    "characters": "caracteres",
+    "validation": {
+      "amountRequired": "Por favor ingresa un monto válido",
+      "amountPositive": "El monto debe ser mayor que 0",
+      "amountTooLarge": "El monto es demasiado grande",
+      "descriptionRequired": "Por favor ingresa una descripción",
+      "descriptionTooLong": "La descripción debe tener menos de 200 caracteres",
+      "dateRequired": "Por favor selecciona una fecha"
+    }
+  },
+  "filters": {
+    "searchExpenses": "Buscar gastos...",
+    "from": "Desde:",
+    "to": "Hasta:",
+    "startDate": "Fecha inicio",
+    "endDate": "Fecha fin",
+    "clearFilters": "Limpiar filtros"
+  },
+  "export": {
+    "exportAs": "Exportar como",
+    "csv": "Exportar como CSV",
+    "json": "Exportar como JSON",
+    "noExpenses": "No hay gastos para exportar"
+  },
+  "language": {
+    "select": "Idioma",
+    "en": "Inglés",
+    "es": "Español"
+  },
+  "metadata": {
+    "title": "ExpenseTracker - Administra tus Finanzas Personales",
+    "description": "Una aplicación moderna de seguimiento de gastos para ayudarte a administrar tus finanzas personales, rastrear gastos y obtener información sobre tus hábitos financieros."
+  }
+}

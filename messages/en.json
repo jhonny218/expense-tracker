@@ -1,0 +1,109 @@
+{
+  "common": {
+    "appName": "ExpenseTracker",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "all": "All",
+    "noData": "No data available",
+    "confirm": "Confirm",
+    "success": "Success",
+    "error": "Error"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "expenses": "Expenses"
+  },
+  "categories": {
+    "Food": "Food",
+    "Transportation": "Transportation",
+    "Entertainment": "Entertainment",
+    "Shopping": "Shopping",
+    "Bills": "Bills",
+    "Other": "Other",
+    "all": "All Categories"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Track and manage your expenses",
+    "totalSpending": "Total Spending",
+    "thisMonth": "This Month",
+    "currentMonthSpending": "Current month spending",
+    "averageExpense": "Average Expense",
+    "perTransaction": "Per transaction",
+    "topCategory": "Top Category",
+    "noExpensesYet": "No expenses yet",
+    "recentExpenses": "Recent Expenses",
+    "viewAll": "View all",
+    "expenses": "expenses",
+    "monthlyTrend": "Monthly Spending Trend",
+    "categoryBreakdown": "Spending by Category",
+    "noSpendingData": "No spending data available"
+  },
+  "expenses": {
+    "title": "Expenses",
+    "subtitle": "View and manage all your expenses",
+    "addExpense": "Add Expense",
+    "editExpense": "Edit Expense",
+    "addNew": "Add New Expense",
+    "noExpenses": "No expenses found",
+    "noExpensesHint": "Start tracking your spending by adding your first expense.",
+    "adjustFilters": "Try adjusting your filters to find what you're looking for.",
+    "showing": "Showing",
+    "expense": "expense",
+    "expensePlural": "expenses",
+    "expenseAdded": "Expense added!",
+    "expenseUpdated": "Expense updated!",
+    "expenseDeleted": "Expense deleted!"
+  },
+  "form": {
+    "amount": "Amount",
+    "amountPlaceholder": "0.00",
+    "category": "Category",
+    "description": "Description",
+    "descriptionPlaceholder": "What did you spend on?",
+    "date": "Date",
+    "addExpense": "Add Expense",
+    "updateExpense": "Update Expense",
+    "adding": "Adding...",
+    "updating": "Updating...",
+    "characters": "characters",
+    "validation": {
+      "amountRequired": "Please enter a valid amount",
+      "amountPositive": "Amount must be greater than 0",
+      "amountTooLarge": "Amount is too large",
+      "descriptionRequired": "Please enter a description",
+      "descriptionTooLong": "Description must be less than 200 characters",
+      "dateRequired": "Please select a date"
+    }
+  },
+  "filters": {
+    "searchExpenses": "Search expenses...",
+    "from": "From:",
+    "to": "To:",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "clearFilters": "Clear filters"
+  },
+  "export": {
+    "exportAs": "Export as",
+    "csv": "Export as CSV",
+    "json": "Export as JSON",
+    "noExpenses": "No expenses to export"
+  },
+  "language": {
+    "select": "Language",
+    "en": "English",
+    "es": "Spanish"
+  },
+  "metadata": {
+    "title": "ExpenseTracker - Manage Your Personal Finances",
+    "description": "A modern expense tracking application to help you manage your personal finances, track spending, and gain insights into your financial habits."
+  }
+}
