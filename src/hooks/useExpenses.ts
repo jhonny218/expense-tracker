@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useCallback, useMemo } from 'react';
+import { useState, useCallback, useMemo } from 'react';
 import { v4 as uuidv4 } from 'uuid';
 import {
   Expense,
@@ -25,8 +25,8 @@ import {
 } from 'date-fns';
 
 export function useExpenses() {
-  const [expenses, setExpenses] = useState<Expense[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
+  const [expenses, setExpenses] = useState<Expense[]>(() => getExpenses());
+  const isLoading = false;
   const [filters, setFilters] = useState<ExpenseFilters>({
     search: '',
     category: 'All',
@@ -34,12 +34,7 @@ export function useExpenses() {
     endDate: null,
   });
 
-  // Load expenses from localStorage on mount
-  useEffect(() => {
-    const loadedExpenses = getExpenses();
-    setExpenses(loadedExpenses);
-    setIsLoading(false);
-  }, []);
+  // Expenses loaded synchronously via state initializer
 
   // Add a new expense
   const addExpense = useCallback((formData: ExpenseFormData) => {
@@ -95,10 +90,8 @@ export function useExpenses() {
 
   // Delete an expense
   const deleteExpense = useCallback((id: string) => {
-    setExpenses((prev) => {
-      const updated = deleteExpenseFromStorage(id);
-      return updated;
-    });
+    const updated = deleteExpenseFromStorage(id);
+    setExpenses(updated);
   }, []);
 
   // Filtered expenses

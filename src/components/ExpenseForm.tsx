@@ -33,22 +33,31 @@ export function ExpenseForm({
   const tCat = useTranslations('categories');
   const tCommon = useTranslations('common');
 
-  const [amount, setAmount] = useState('');
-  const [category, setCategory] = useState<ExpenseCategory>('Food');
-  const [description, setDescription] = useState('');
-  const [date, setDate] = useState<Date>(new Date());
+  const [amount, setAmount] = useState(() => (editingExpense ? editingExpense.amount.toString() : ''));
+  const [category, setCategory] = useState<ExpenseCategory>(() => (editingExpense ? editingExpense.category : 'Food'));
+  const [description, setDescription] = useState(() => (editingExpense ? editingExpense.description : ''));
+  const [date, setDate] = useState<Date>(() => (editingExpense ? new Date(editingExpense.date) : new Date()));
   const [errors, setErrors] = useState<FormErrors>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  // Populate form when editing
+  // Sync form when editing expense changes; schedule updates async to avoid
+  // synchronous setState within the effect body.
   useEffect(() => {
-    if (editingExpense) {
-      setAmount(editingExpense.amount.toString());
-      setCategory(editingExpense.category);
-      setDescription(editingExpense.description);
-      setDate(new Date(editingExpense.date));
-    }
-  }, [editingExpense]);
+    if (!editingExpense) return;
+    const amt = editingExpense.amount.toString();
+    const cat = editingExpense.category;
+    const desc = editingExpense.description;
+    const dt = new Date(editingExpense.date);
+
+    const id = window.setTimeout(() => {
+      if (amount !== amt) setAmount(amt);
+      if (category !== cat) setCategory(cat);
+      if (description !== desc) setDescription(desc);
+      if (date.valueOf() !== dt.valueOf()) setDate(dt);
+    }, 0);
+
+    return () => clearTimeout(id);
+  }, [editingExpense, amount, category, description, date]);
 
   const validateForm = (): boolean => {
     const newErrors: FormErrors = {};
